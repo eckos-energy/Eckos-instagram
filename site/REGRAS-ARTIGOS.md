@@ -48,4 +48,4 @@ Eckos Energy: soluções em energia (solar on-grid, híbrido e off-grid, bateria
 - O artigo é gravado com status `aguardando` e apresentado ao Gabriel junto com o post.
 - `rascunho`: o Gabriel quer ver no WordPress antes; a liberação cria um rascunho e devolve o link.
 - `aprovado` só com OK explícito do Gabriel ("pode publicar o artigo N04") ou mudança dele no calendário.
-- A liberação (7h e 15h) roda `scripts/sincronizar_artigos.py`, dá push e o GitHub Actions publica no horário (`.github/workflows/publicar-site.yml`).
+- A liberação (de hora em hora, das 6h13 às 22h13) roda `scripts/sincronizar_artigos.py`, dá push e o GitHub Actions publica no horário (`.github/workflows/publicar-site.yml`).
