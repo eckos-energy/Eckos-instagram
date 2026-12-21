@@ -1,5 +1,5 @@
 {
-  "em": "2026-12-21T23:25:52.063690+00:00",
+  "em": "2026-12-21T23:26:53.179389+00:00",
   "conta": {
     "username": "eckos.energy",
     "account_type": "BUSINESS"
@@ -15,5 +15,15 @@
       }
     ]
   },
-  "ok": true
+  "ok": true,
+  "teste_localizacao": {
+    "103644948463133": {
+      "aceito": true,
+      "status": {
+        "status_code": "FINISHED",
+        "status": "FINISHED",
+        "id": "18109310603443871"
+      }
+    }
+  }
 }
