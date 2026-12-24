@@ -1,4 +1,0 @@
-{
-  "erro": "POST 17841443316127313/media_publish -> HTTP 400: {\"error\":{\"message\":\"Media ID is not available\",\"type\":\"OAuthException\",\"code\":9007,\"error_subcode\":2207027,\"is_transient\":false,\"error_user_title\":\"Cannot Publish\",\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"fbtrace_id\":\"AeHzu51gs4NFE5gR4p0jY5z\"}}",
-  "em": "2026-12-24T11:51:35.855272+00:00"
-}
